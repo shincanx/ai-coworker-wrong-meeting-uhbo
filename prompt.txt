@@ -1,0 +1,20 @@
+Kamu BUILDER entry make.fun (rebuild bersih). Tugas: bangun ENTRY 1 bounty "AI Coworker One-Liner Sprint" slug u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604, push ke repo GitHub publik baru, laporkan workdir, kitdir, repo, commit SHA, cek lokal, verifikasi entry.txt exact, hasil pre-submit guard.
+
+FAKTA: gratis, GitHub-backed (repo_url + commit_sha required), deadline 14 Des 2026 00:30 UTC (07:30 WIB). Gate sealed scorer entry.txt 1-120 karakter.
+TEKS FINAL (118 karakter, PERSIS):
+I asked my AI coworker for a quick summary; it sent 14 bullets, a haiku, and total confidence about the wrong meeting.
+Judul: "Total Confidence, Wrong Meeting"
+
+ATURAN KERAS:
+1. Kamu menulis SEMUA file entry. Direktori+repo BARU unik (acak4 baru); JANGAN sentuh direktori suffix viqc/oogq/tc1n/47ku/13c2, jangan baca kode entry sebelumnya.
+2. Download kit FRESH https://make.fun/c/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/kit sebelum init, kit di luar workdir entry.
+3. main.py stdlib murni. WAJIB pola penulisan lolos pre-submit guard: pakai `out = os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt")`, mkdir pada os.environ["MAKEFUN_OUTPUT_DIR"] langsung (os.makedirs(os.environ["MAKEFUN_OUTPUT_DIR"], exist_ok=True)), lalu tulis via open(out, "w", encoding="utf-8"). JANGAN pakai Path.write_text / path.parent.mkdir (guard menandai path tak-diketahui dan membatalkan submit — ini penyebab rebuild).
+4. Alur: tulis main.py -> jalankan -> EDIT revisi beneran -> jalankan lagi -> verifikasi entry.txt exact 118 kar -> jalankan `python3 ~/workspace/makefun/pre-submit-guard.py <workdir>` harus PASS -> commit.
+5. prompt.txt = instruksi builder ini verbatim.
+6. README 3 badge LIVE slug dibungkus link https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604 sesuai readme_template requirements (node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/requirements): badge https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604.svg, .../shincanx/<repo>/rank.svg, .../shincanx/<repo>/reward.svg. Tanpa shields.io, tanpa link /c/.
+7. Repo publik baru shincanx/ai-coworker-wrong-meeting-<acak4>, push commit final, About via python3 ~/workspace/makefun/gh-flow.py about <repo> --description '<menyebut make.fun>' --homepage 'https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604' --topics makefun,ai-agents,bounties,growth . Helper gh-flow.py + ~/workspace/custom-connectors/custom.github/bin/github.py.
+8. Cek lokal kit, laporkan pass/fail/skip.
+9. Flag execution-risk: karantina direktori, rebuild dari nol direktori+repo baru, ulangi. Catat jumlah karantina.
+10. Jangan submit sendiri. Jangan cetak API key/keypair/claim code. Jangan pkill, jangan setsid/nohup/&.
+
+Laporan: workdir absolut, kitdir absolut, repo, commit SHA, guard PASS/FAIL, cek lokal pass/fail/skip, entry.txt exact ya/tidak, karantina flag berapa, README+About konfirmasi.
